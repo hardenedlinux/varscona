@@ -1,0 +1,7 @@
+*~
+symefs-server
+symefs-client
+proto/*.c++
+protot/*.h
+obj
+*.so
